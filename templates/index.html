@@ -1,0 +1,82 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="lego-city-page city-image-page">
+
+    <div class="sky">
+    <img class="cloud cloud-one clean-black-bg"
+         src="{{ url_for('static', filename='images/city/cloud.png') }}"
+         alt="LEGO cloud">
+
+    <img class="cloud cloud-two clean-black-bg"
+         src="{{ url_for('static', filename='images/city/cloud.png') }}"
+         alt="LEGO cloud">
+
+    <img class="city-sun clean-black-bg"
+         src="{{ url_for('static', filename='images/city/sun.png') }}"
+         alt="LEGO sun">
+</div>
+
+    <section class="city-title image-city-title">
+        <img src="{{ url_for('static', filename='images/city/site_title.png') }}" alt="LEGO MiniGames City">
+        <p>Choose a building and enter a mini-game.</p>
+    </section>
+
+    <section class="lego-city image-building-city">
+
+        <a href="{{ url_for('trivia') }}"
+           class="image-building-card loading-link"
+           data-game="Trivia Tower">
+            <img src="{{ url_for('static', filename='images/city/building_trivia.png') }}" alt="Trivia Tower building">
+            <div class="building-game-label">Trivia Tower</div>
+        </a>
+
+        <a href="{{ url_for('hangman') }}"
+           class="image-building-card loading-link"
+           data-game="Theme Factory">
+            <img src="{{ url_for('static', filename='images/city/building_hangman.png') }}" alt="Theme Factory building">
+            <div class="building-game-label">Theme Factory</div>
+        </a>
+
+        <a href="{{ url_for('memory') }}"
+           class="image-building-card loading-link"
+           data-game="Memory House">
+            <img src="{{ url_for('static', filename='images/city/building_memory.png') }}" alt="Memory House building">
+            <div class="building-game-label">Memory House</div>
+        </a>
+
+        <a href="{{ url_for('platformer') }}"
+           class="image-building-card loading-link"
+           data-game="Brick Parkour">
+            <img src="{{ url_for('static', filename='images/city/building_platformer.png') }}" alt="Brick Parkour building">
+            <div class="building-game-label">Brick Parkour</div>
+        </a>
+
+    </section>
+
+    <section class="city-ground image-road-section">
+        <div class="image-road">
+            <div class="road-tile-strip">
+                <img src="{{ url_for('static', filename='images/city/lego_road.png') }}" alt="LEGO road">
+                <img src="{{ url_for('static', filename='images/city/lego_road.png') }}" alt="LEGO road">
+                <img src="{{ url_for('static', filename='images/city/lego_road.png') }}" alt="LEGO road">
+            </div>
+
+            <img class="lego-truck" src="{{ url_for('static', filename='images/city/lego_truck.png') }}" alt="LEGO truck">
+        </div>
+    </section>
+
+    <div class="floating-brick brick-red"></div>
+    <div class="floating-brick brick-blue"></div>
+    <div class="floating-brick brick-yellow"></div>
+
+    <img class="city-ninja clean-black-bg"
+     src="{{ url_for('static', filename='images/city/ninja.png') }}"
+     alt="LEGO ninja">
+
+</section>
+
+<script src="{{ url_for('static', filename='js/city.js') }}"></script>
+
+{% endblock %}

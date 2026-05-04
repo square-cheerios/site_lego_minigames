@@ -1,0 +1,67 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="game-page hangman-page">
+    <h1>Guess the LEGO Theme</h1>
+
+    <div class="hangman-layout">
+
+        <div class="lego-hangman-stage">
+            {% if hangman_image %}
+                <img src="{{ url_for('static', filename='images/' + hangman_image) }}" alt="LEGO hangman progress">
+            {% else %}
+                <div class="empty-hangman">
+                    <div class="empty-brick"></div>
+                    <p>No wrong guesses yet.</p>
+                </div>
+            {% endif %}
+        </div>
+
+        <div class="question-box hangman-box">
+            <p class="hangman-hint">
+                <strong>Hint:</strong> {{ hint }}
+            </p>
+
+            <h2 class="hangman-word">{{ displayed_word }}</h2>
+
+            <p class="attempts-text">
+                Attempts left: <strong>{{ attempts_left }}</strong>
+            </p>
+
+            <p class="wrong-title">Wrong letters:</p>
+
+            <div class="wrong-letters-box">
+                {% if wrong_letters %}
+                    {% for letter in wrong_letters %}
+                        <span class="wrong-letter">{{ letter }}</span>
+                    {% endfor %}
+                {% else %}
+                    <span class="no-wrong-letters">None yet</span>
+                {% endif %}
+            </div>
+
+            {% if finished %}
+                {% if won %}
+                    <h2 class="win-message">You won!</h2>
+                    <p>You saved the LEGO minifigure.</p>
+                {% else %}
+                    <h2 class="lose-message">You lost!</h2>
+                    <p>The LEGO minifigure is complete.</p>
+                {% endif %}
+
+                <p>The answer was: <strong>{{ answer }}</strong></p>
+
+                <a href="{{ url_for('restart_hangman') }}" class="button">Play again</a>
+            {% else %}
+                <form method="POST" class="hangman-form">
+                    <input type="text" name="letter" maxlength="1" class="letter-input" required>
+                    <button type="submit" class="button">Guess</button>
+                </form>
+            {% endif %}
+        </div>
+
+    </div>
+</section>
+
+{% endblock %}

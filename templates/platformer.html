@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="game-page platformer-page">
+    <h1>LEGO Platformer Adventure</h1>
+
+    <p class="platformer-subtitle">
+        Collect all the LEGO pieces and complete all 5 levels.
+    </p>
+
+    <div class="platformer-hud">
+        <p>Level: <span id="level-number">1</span> / 5</p>
+        <p>LEGO pieces: <span id="piece-count">0</span> / <span id="piece-goal">3</span></p>
+        <p>Lives: <span id="lives-count">3</span></p>
+    </div>
+
+    <canvas id="gameCanvas" width="900" height="500"></canvas>
+
+    <div class="platformer-controls">
+        <button onclick="restartPlatformer()" class="button">Restart level</button>
+        <button onclick="restartWholeGame()" class="button secondary-button">Restart game</button>
+    </div>
+
+    <div id="platformer-message" class="platformer-message">
+        Use A/D or left/right arrows to move. Use Space, W or Arrow Up to jump.
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/platformer.js') }}"></script>
+
+{% endblock %}

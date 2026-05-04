@@ -1,0 +1,145 @@
+[
+  {
+    "difficulty": "easy",
+    "question": "LEGO was founded in Denmark.",
+    "type": "true_false",
+    "options": ["True", "False"],
+    "answer": "True"
+  },
+  {
+    "difficulty": "easy",
+    "question": "What does the word LEGO come from?",
+    "type": "multiple_choice",
+    "options": ["Play well", "Build fast", "Small bricks", "Color blocks"],
+    "answer": "Play well"
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which LEGO theme is known for ninja characters?",
+    "type": "multiple_choice",
+    "options": ["LEGO City", "LEGO Ninjago", "LEGO Friends", "LEGO Architecture"],
+    "answer": "LEGO Ninjago"
+  },
+  {
+    "difficulty": "easy",
+    "question": "LEGO bricks can only be used to build houses.",
+    "type": "true_false",
+    "options": ["True", "False"],
+    "answer": "False"
+  },
+  {
+    "difficulty": "easy",
+    "question": "Which LEGO theme focuses on cars, gears, axles and mechanical functions?",
+    "type": "multiple_choice",
+    "options": ["LEGO Technic", "LEGO Friends", "LEGO Duplo", "LEGO Dots"],
+    "answer": "LEGO Technic"
+  },
+
+  {
+    "difficulty": "medium",
+    "question": "Who founded the LEGO Group?",
+    "type": "multiple_choice",
+    "options": ["Ole Kirk Kristiansen", "Godtfred Kirk Christiansen", "Markus Persson", "Jens Nygaard Knudsen"],
+    "answer": "Ole Kirk Kristiansen"
+  },
+  {
+    "difficulty": "medium",
+    "question": "In which year was the LEGO Group founded?",
+    "type": "multiple_choice",
+    "options": ["1932", "1949", "1958", "1978"],
+    "answer": "1932"
+  },
+  {
+    "difficulty": "medium",
+    "question": "The modern LEGO brick with tubes underneath was patented in 1958.",
+    "type": "true_false",
+    "options": ["True", "False"],
+    "answer": "True"
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which LEGO product line is aimed mainly at younger children and uses larger bricks?",
+    "type": "multiple_choice",
+    "options": ["LEGO Duplo", "LEGO Technic", "LEGO Architecture", "LEGO Ideas"],
+    "answer": "LEGO Duplo"
+  },
+  {
+    "difficulty": "medium",
+    "question": "Which LEGO theme is based on real-world buildings and famous landmarks?",
+    "type": "multiple_choice",
+    "options": ["LEGO Architecture", "LEGO Ninjago", "LEGO Bionicle", "LEGO Hidden Side"],
+    "answer": "LEGO Architecture"
+  },
+
+  {
+    "difficulty": "hard",
+    "question": "Which LEGO theme is often credited with helping LEGO during its serious financial crisis in the early 2000s?",
+    "type": "multiple_choice",
+    "options": ["LEGO Bionicle", "LEGO Friends", "LEGO Vidiyo", "LEGO Dots"],
+    "answer": "LEGO Bionicle"
+  },
+  {
+    "difficulty": "hard",
+    "question": "What was the name of the first LEGO modular building released in 2007?",
+    "type": "multiple_choice",
+    "options": ["Cafe Corner", "Green Grocer", "Market Street", "Town Hall"],
+    "answer": "Cafe Corner"
+  },
+  {
+    "difficulty": "hard",
+    "question": "LEGO Mindstorms was connected to robotics and programmable LEGO models.",
+    "type": "true_false",
+    "options": ["True", "False"],
+    "answer": "True"
+  },
+  {
+    "difficulty": "hard",
+    "question": "Which LEGO theme introduced constraction-style biomechanical heroes such as Toa characters?",
+    "type": "multiple_choice",
+    "options": ["LEGO Bionicle", "LEGO Castle", "LEGO Space Police", "LEGO Adventurers"],
+    "answer": "LEGO Bionicle"
+  },
+  {
+    "difficulty": "hard",
+    "question": "The LEGO minifigure was introduced before 1950.",
+    "type": "true_false",
+    "options": ["True", "False"],
+    "answer": "False"
+  },
+
+  {
+    "difficulty": "expert",
+    "question": "Which LEGO designer is widely associated with creating the classic LEGO minifigure design?",
+    "type": "multiple_choice",
+    "options": ["Jens Nygaard Knudsen", "Ole Kirk Kristiansen", "Mark Stafford", "Niels Milan Pedersen"],
+    "answer": "Jens Nygaard Knudsen"
+  },
+  {
+    "difficulty": "expert",
+    "question": "Which early plastic brick system inspired LEGO's own interlocking brick development?",
+    "type": "multiple_choice",
+    "options": ["Kiddicraft Self-Locking Bricks", "Meccano Blocks", "Tente Bricks", "Minibrix Rubber Blocks"],
+    "answer": "Kiddicraft Self-Locking Bricks"
+  },
+  {
+    "difficulty": "expert",
+    "question": "Which LEGO theme launched in 2001 and used a deep original story with masks, tribes and biomechanical heroes?",
+    "type": "multiple_choice",
+    "options": ["Bionicle", "Exo-Force", "Hero Factory", "Alpha Team"],
+    "answer": "Bionicle"
+  },
+  {
+    "difficulty": "expert",
+    "question": "What is the name of the LEGO fan platform that later evolved into LEGO Ideas?",
+    "type": "multiple_choice",
+    "options": ["LEGO Cuusoo", "LEGO Universe", "BrickLink Studio", "LEGO Fusion"],
+    "answer": "LEGO Cuusoo"
+  },
+  {
+    "difficulty": "expert",
+    "question": "In LEGO terminology, what does 'SNOT' usually mean?",
+    "type": "multiple_choice",
+    "options": ["Studs Not On Top", "Special New Official Technique", "System Not Over Technic", "Stud Network Object Type"],
+    "answer": "Studs Not On Top"
+  }
+]

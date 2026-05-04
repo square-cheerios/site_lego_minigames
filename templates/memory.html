@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="game-page memory-page">
+    <h1>LEGO Memory Game</h1>
+
+    <p class="memory-subtitle">
+        Choose a difficulty and match the LEGO theme logos.
+    </p>
+
+    <div id="memory-difficulty-screen" class="question-box">
+        <h2>Choose your difficulty</h2>
+
+        <div class="difficulty-grid">
+            <button class="difficulty-card easy-card" onclick="startMemoryGame('easy')">
+                <h3>Easy</h3>
+                <p>6 cards</p>
+            </button>
+
+            <button class="difficulty-card medium-card" onclick="startMemoryGame('medium')">
+                <h3>Medium</h3>
+                <p>10 cards</p>
+            </button>
+
+            <button class="difficulty-card hard-card" onclick="startMemoryGame('hard')">
+                <h3>Hard</h3>
+                <p>16 cards</p>
+            </button>
+        </div>
+    </div>
+
+    <div id="memory-game-screen" class="memory-game-screen hidden">
+        <div class="memory-info">
+            <p>Difficulty: <span id="memory-difficulty-label">Easy</span></p>
+            <p>Moves: <span id="moves">0</span></p>
+
+            <button onclick="restartMemoryGame()" class="button">Restart</button>
+            <button onclick="changeMemoryDifficulty()" class="button secondary-button">Change difficulty</button>
+        </div>
+
+        <div id="memory-board" class="memory-board"></div>
+
+        <h2 id="memory-message"></h2>
+    </div>
+</section>
+
+<script src="{{ url_for('static', filename='js/memory.js') }}"></script>
+
+{% endblock %}

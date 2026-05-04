@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LEGO MiniGames</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="{{ url_for('home') }}" class="logo image-logo">
+    <img src="{{ url_for('static', filename='images/city/site_title.png') }}" alt="LEGO MiniGames City">
+</a>
+
+            <div class="nav-links">
+                <a href="{{ url_for('trivia') }}" class="loading-link" data-game="Trivia Tower">Trivia</a>
+                <a href="{{ url_for('hangman') }}" class="loading-link" data-game="Theme Factory">Hangman</a>
+                <a href="{{ url_for('memory') }}" class="loading-link" data-game="Memory House">Memory</a>
+                <a href="{{ url_for('platformer') }}" class="loading-link" data-game="Brick Parkour">Platformer</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-box">
+            <img src="{{ url_for('static', filename='images/brick_loading.gif') }}" alt="Loading LEGO game">
+            <h2 id="loading-title">Loading game...</h2>
+            <p>Preparing the bricks...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/loading.js') }}"></script>
+</body>
+</html>

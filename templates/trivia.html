@@ -1,0 +1,71 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="game-page">
+    <h1>LEGO Trivia Quiz</h1>
+
+    {% if choosing_difficulty %}
+        <div class="question-box">
+            <h2>Choose your difficulty</h2>
+            <p>Each difficulty has 5 LEGO-themed questions.</p>
+
+            <div class="difficulty-grid">
+                <a href="{{ url_for('trivia', difficulty='easy') }}" class="difficulty-card easy-card">
+                    <h3>Easy</h3>
+                    <p>Basic LEGO facts</p>
+                </a>
+
+                <a href="{{ url_for('trivia', difficulty='medium') }}" class="difficulty-card medium-card">
+                    <h3>Medium</h3>
+                    <p>History and themes</p>
+                </a>
+
+                <a href="{{ url_for('trivia', difficulty='hard') }}" class="difficulty-card hard-card">
+                    <h3>Hard</h3>
+                    <p>More specific LEGO knowledge</p>
+                </a>
+
+                <a href="{{ url_for('trivia', difficulty='expert') }}" class="difficulty-card expert-card">
+                    <h3>Expert</h3>
+                    <p>Niche fan-level questions</p>
+                </a>
+            </div>
+        </div>
+
+    {% elif finished %}
+        <div class="result-box">
+            <h2>Game finished!</h2>
+            <p>Difficulty: <strong>{{ difficulty|capitalize }}</strong></p>
+            <p>Your score is {{ score }} / {{ total }}</p>
+
+            <a href="{{ url_for('restart_trivia') }}" class="button">Play again</a>
+            <a href="{{ url_for('change_trivia_difficulty') }}" class="button secondary-button">Change difficulty</a>
+        </div>
+
+    {% else %}
+        <div class="question-box">
+            <p class="question-count">
+                Difficulty: {{ difficulty|capitalize }} |
+                Question {{ question_number }} / {{ total }}
+            </p>
+
+            <h2>{{ question.question }}</h2>
+
+            <form method="POST">
+                {% for option in question.options %}
+                    <label class="answer-option">
+                        <input type="radio" name="answer" value="{{ option }}" required>
+                        {{ option }}
+                    </label>
+                {% endfor %}
+
+                <button type="submit" class="button">Submit answer</button>
+            </form>
+
+            <a href="{{ url_for('change_trivia_difficulty') }}" class="small-link">Change difficulty</a>
+        </div>
+    {% endif %}
+</section>
+
+{% endblock %}
